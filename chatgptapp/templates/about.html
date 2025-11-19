@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" href="{% static 'images/chelsea logo.png' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'about' %}">About</a> |
+        <a href="{% url 'services' %}">Services</a> |
+        <a href="{% url 'contact' %}">Contact</a> |
+        <a href="{% url 'gallery' %}">Gallery</a>
+    </nav>
+    <h2>This is about page</h2>
+    <p><span>This is a company which was founded in the year 1990 and it previously dealt with day-to-day service provision like paint work, plumbing, electrical faults cardboard and kitchen appliances application but in the year 2020, the services were withdrawn and replaced with tech-like services such as those listed in the sevices page</span></p>
+    <p>We plan on expanding our services and also our roots to other states due to high demand of our services.</p>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" href="{% static 'images/chelsea logo.png' %}" type="image/png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'about' %}">About</a> |
+        <a href="{% url 'services' %}">Services</a> |
+        <a href="{% url 'contact' %}">Contact</a> |
+        <a href="{% url 'gallery' %}">Gallery</a>
+    </nav>
+    <h2>This is my home page</h2>
+    <p><span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores maxime dignissimos eligendi eos incidunt mollitia sit perspiciatis, minus reiciendis odio modi est recusandae atque eveniet. Fugiat sunt nobis molestiae voluptatem.</span></p>
+
+    {% comment %} <img src="{% static 'images/chelsea logo.png' %}" alt=""> {% endcomment %}
+</body>
+</html>

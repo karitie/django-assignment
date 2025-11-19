@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" href="{% static 'images/chelsea logo.png' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services Page</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'about' %}">About</a> |
+        <a href="{% url 'services' %}">Services</a> |
+        <a href="{% url 'contact' %}">Contact</a> |
+        <a href="{% url 'gallery' %}">Gallery</a>
+    </nav>
+    <h2>This is services page</h2>
+    <p><span>We provide a wide range of services.</span></p>
+    <p>They include~:</p>
+    <ul>
+        <li>Web Development</li>
+        <li>Mobile App Development</li>
+        <li>Digital Marketing</li>
+        <li>Graphic Design</li>
+        <li>SEO Services</li>
+</body>
+</html>

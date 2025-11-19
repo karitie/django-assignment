@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" href="{% static 'images/chelsea logo.png' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery Page</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'about' %}">About</a> |
+        <a href="{% url 'services' %}">Services</a> |
+        <a href="{% url 'contact' %}">Contact</a> |
+        <a href="{% url 'gallery' %}">Gallery</a>
+    </nav>
+    <h2>This is gallery page</h2>
+    <p><span>This is the gallery section, enjoy</span></p>
+    <img src="{% static 'images/LM_main.jpeg' %}" alt="">
+    <img src="{% static 'images/MC_logo.png' %}" alt="">
+    <img src="{% static 'images/lionel_messi.jpeg' %}" alt="">
+    <img src="{% static 'images/RM_logo.png' %}" alt="">
+    <img src="{% static 'images/img-1.png' %}" alt="">
+    <img src="{% static 'images/img-2.png' %}" alt="">
+    <img src="{% static 'images/img-3.jpg' %}" alt="">
+    <img src="{% static 'images/LM_argentina.jpeg' %}" alt="">
+</body>
+</html>

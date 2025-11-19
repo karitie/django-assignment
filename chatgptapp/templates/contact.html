@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" href="{% static 'images/chelsea logo.png' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'about' %}">About</a> |
+        <a href="{% url 'services' %}">Services</a> |
+        <a href="{% url 'contact' %}">Contact</a> |
+        <a href="{% url 'gallery' %}">Gallery</a>
+    </nav>
+    <h2>This is contact page</h2>
+    <p><span>You can contact us through the following pages</span></p>
+    <ul>
+        <li>Email: abcd123@gmail.com</li>
+        <li>Phone: +123-456-7890</li>
+        <li>Address: 1234 Street Name, City, Country</li>  
+        <li>Instagram: @luxenbourg</li> 
+    </ul>
+</body>
+</html>
